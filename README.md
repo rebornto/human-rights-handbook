@@ -1,6 +1,8 @@
 # 《国际人权法》开卷考试要点手册
 
 > 姊妹手册：《国际商事仲裁》→ <https://github.com/rebornto/icc-arbitration-handbook>　｜　两本合辑 → <https://github.com/rebornto/law-exam-handbooks>
+>
+> **本仓库已归档（只读）。** 维护与更新已迁到合辑 <https://github.com/rebornto/law-exam-handbooks>；本仓库仅保留历史与旧链接。
 
 A4 双栏 8.5 pt、20 页、165 个考点、272 条 ▲ 易错、89 条公约条款索引、47 条五星考点——按「翻页找得到、照句式抄得下」编排的开卷考场手册。
 
